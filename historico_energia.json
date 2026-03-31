@@ -1,0 +1,35 @@
+[
+  {
+    "data_fim": "26/01/2026",
+    "data_inicio": "26/12/2025",
+    "valor_total": 245.1,
+    "consumo_total_kwh": 172.0,
+    "preco_kwh": 1.425,
+    "consumo_ac": 93.19,
+    "consumo_ventiladores": 31.68,
+    "consumo_casa": 47.13,
+    "valor_casal": 159.65985,
+    "meninos_presentes": [
+      "Daniel",
+      "Luciano"
+    ],
+    "timestamp": "2026-02-03T20:16:40.386247"
+  },
+  {
+    "data_fim": "24/02/2026",
+    "data_inicio": "26/01/2026",
+    "valor_total": 212.26,
+    "consumo_total_kwh": 150.0,
+    "preco_kwh": 1.4150666666666667,
+    "consumo_ac": 75.08000000000004,
+    "consumo_ventiladores": 0.0,
+    "consumo_casa": 74.91999999999996,
+    "valor_casal": 148.64992320000005,
+    "meninos_presentes": [
+      "Daniel",
+      "Francinaldo",
+      "Luciano"
+    ],
+    "timestamp": "2026-03-02T12:40:38.882523"
+  }
+]

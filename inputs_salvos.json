@@ -1,0 +1,15 @@
+{
+  "valor": "212.26",
+  "consumo": "150",
+  "ac_ant": "405.78",
+  "ac_atual": "480.86",
+  "data_ini": "26/01/2026",
+  "data_fim": "24/02/2026",
+  "data_ferias": "26/01/2026",
+  "daniel": false,
+  "francinaldo": false,
+  "luciano": false,
+  "vent_60w": 2,
+  "vent_140w": 1,
+  "horas_vent": 12
+}
